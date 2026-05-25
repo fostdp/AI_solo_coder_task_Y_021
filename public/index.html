@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌳 树木年轮生长模拟</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1a472a 0%, #2d5a27 50%, #1a472a 100%);
+            min-height: 100vh;
+            color: #fff;
+        }
+
+        .container {
+            display: flex;
+            height: 100vh;
+        }
+
+        .sidebar {
+            width: 400px;
+            background: rgba(0, 0, 0, 0.3);
+            padding: 20px;
+            overflow-y: auto;
+            border-right: 2px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .main-content {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 20px;
+            font-size: 24px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        .canvas-container {
+            background: radial-gradient(circle, #3d2914 0%, #2a1a0a 100%);
+            border-radius: 50%;
+            box-shadow: 
+                0 0 50px rgba(0, 0, 0, 0.5),
+                inset 0 0 100px rgba(0, 0, 0, 0.3);
+            padding: 20px;
+        }
+
+        canvas {
+            display: block;
+            border-radius: 50%;
+        }
+
+        .control-section {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            padding: 15px;
+            margin-bottom: 15px;
+        }
+
+        .control-section h3 {
+            margin-bottom: 10px;
+            font-size: 16px;
+            color: #90EE90;
+        }
+
+        .slider-group {
+            margin-bottom: 10px;
+        }
+
+        .slider-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-size: 14px;
+        }
+
+        .slider-group input[type="range"] {
+            width: 100%;
+            height: 6px;
+            border-radius: 3px;
+            background: rgba(255, 255, 255, 0.3);
+            outline: none;
+            -webkit-appearance: none;
+        }
+
+        .slider-group input[type="range"]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            background: #90EE90;
+            cursor: pointer;
+        }
+
+        .value-display {
+            text-align: right;
+            font-size: 12px;
+            color: #90EE90;
+        }
+
+        .btn {
+            width: 100%;
+            padding: 12px;
+            margin: 5px 0;
+            border: none;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #4CAF50, #45a049);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(76, 175, 80, 0.4);
+        }
+
+        .btn-secondary {
+            background: linear-gradient(135deg, #2196F3, #1976D2);
+            color: white;
+        }
+
+        .btn-danger {
+            background: linear-gradient(135deg, #f44336, #d32f2f);
+            color: white;
+        }
+
+        .year-controls {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+
+        .year-controls select {
+            flex: 1;
+            padding: 8px;
+            border-radius: 5px;
+            border: none;
+            background: rgba(255, 255, 255, 0.9);
+        }
+
+        .month-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 8px;
+        }
+
+        .month-card {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 8px;
+            padding: 8px;
+            text-align: center;
+            font-size: 12px;
+        }
+
+        .month-card.active {
+            background: rgba(144, 238, 144, 0.3);
+            border: 1px solid #90EE90;
+        }
+
+        .month-card .month-name {
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .info-panel {
+            margin-top: 15px;
+            padding: 10px;
+            background: rgba(0, 0, 0, 0.2);
+            border-radius: 8px;
+            font-size: 12px;
+        }
+
+        .info-item {
+            display: flex;
+            justify-content: space-between;
+            margin: 5px 0;
+        }
+
+        .status {
+            text-align: center;
+            padding: 10px;
+            margin-top: 10px;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+
+        .status.animating {
+            background: rgba(76, 175, 80, 0.3);
+            color: #90EE90;
+        }
+
+        .saved-list {
+            max-height: 200px;
+            overflow-y: auto;
+        }
+
+        .saved-item {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 5px;
+            padding: 8px;
+            margin-bottom: 5px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .saved-item:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        .delete-btn {
+            background: #f44336;
+            color: white;
+            border: none;
+            padding: 3px 8px;
+            border-radius: 3px;
+            cursor: pointer;
+            font-size: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="sidebar">
+            <h1>🌳 树木年轮生长模拟</h1>
+            
+            <div class="control-section">
+            <h3>🌲 树种选择</h3>
+            <div class="select-group">
+                <label>生长模型</label>
+                <select id="speciesSelect" style="width: 100%; padding: 8px; border-radius: 5px; border: none; margin-top: 5px;">
+                </select>
+            </div>
+            <div id="speciesDescription" style="margin-top: 10px; padding: 10px; background: rgba(255,255,255,0.1); border-radius: 5px; font-size: 12px;">
+            </div>
+        </div>
+
+        <div class="control-section">
+            <h3>📊 模拟控制</h3>
+            <div class="slider-group">
+                <label>模拟年数</label>
+                <input type="range" id="yearCount" min="5" max="50" value="20">
+                <div class="value-display" id="yearCountValue">20 年</div>
+            </div>
+            <div class="slider-group">
+                <label>动画速度</label>
+                <input type="range" id="animSpeed" min="1" max="10" value="5">
+                <div class="value-display" id="animSpeedValue">5x</div>
+            </div>
+            <button class="btn btn-primary" id="startBtn">▶ 开始生长模拟</button>
+            <button class="btn btn-secondary" id="resetBtn">🔄 重置</button>
+        </div>
+
+            <div class="control-section">
+                <h3>🌡️ 气候参数 - 第 <span id="currentYearDisplay">1</span> 年</h3>
+                <div class="year-controls">
+                    <select id="yearSelect"></select>
+                    <button class="btn btn-secondary" style="width: auto; padding: 8px 15px;" id="applyToAll">应用到所有</button>
+                </div>
+                
+                <div class="month-grid" id="monthGrid">
+                </div>
+            </div>
+
+            <div class="control-section">
+            <h3>💾 导出与保存</h3>
+            <div style="margin-bottom: 10px;">
+                <label style="display: block; margin-bottom: 5px;">导出分辨率:</label>
+                <select id="exportScale" style="width: 100%; padding: 8px; border-radius: 5px; border: none;">
+                    <option value="1">1x (500x500) - 标准</option>
+                    <option value="2" selected>2x (1000x1000) - 高清</option>
+                    <option value="3">3x (1500x1500) - 超高清</option>
+                    <option value="4">4x (2000x2000) - 原图</option>
+                </select>
+            </div>
+            <div style="margin-bottom: 10px;">
+                <label style="display: block; margin-bottom: 5px;">导出质量:</label>
+                <select id="exportQuality" style="width: 100%; padding: 8px; border-radius: 5px; border: none;">
+                    <option value="low">低 - 快速导出</option>
+                    <option value="medium">中 - 平衡</option>
+                    <option value="high" selected>高 - 最佳质量</option>
+                </select>
+            </div>
+            <div style="margin-bottom: 10px;">
+                <label style="display: flex; align-items: center; gap: 8px;">
+                    <input type="checkbox" id="exportBg" checked> 包含背景
+                </label>
+                <label style="display: flex; align-items: center; gap: 8px;">
+                    <input type="checkbox" id="exportGrain" checked> 包含木纹
+                </label>
+            </div>
+            <button class="btn btn-secondary" id="downloadBtn" style="margin-bottom: 10px;">📥 下载PNG图片</button>
+            <input type="text" id="saveName" placeholder="输入名称..." style="width: 100%; padding: 8px; margin-bottom: 10px; border-radius: 5px; border: none;">
+            <button class="btn btn-primary" id="saveBtn">💾 保存模拟到后端</button>
+            <div class="saved-list" id="savedList"></div>
+        </div>
+
+            <div class="info-panel">
+                <h3>📈 生长信息</h3>
+                <div class="info-item">
+                    <span>当前年数:</span>
+                    <span id="infoYears">0</span>
+                </div>
+                <div class="info-item">
+                    <span>总半径:</span>
+                    <span id="infoRadius">0 px</span>
+                </div>
+                <div class="info-item">
+                    <span>早材平均宽度:</span>
+                    <span id="infoEarlywood">0 px</span>
+                </div>
+                <div class="info-item">
+                    <span>晚材平均宽度:</span>
+                    <span id="infoLatewood">0 px</span>
+                </div>
+            </div>
+
+            <div class="status" id="status">准备就绪</div>
+        </div>
+
+        <div class="main-content">
+            <div class="canvas-container">
+                <canvas id="treeCanvas" width="500" height="500"></canvas>
+            </div>
+        </div>
+    </div>
+
+    <script src="growth-models.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

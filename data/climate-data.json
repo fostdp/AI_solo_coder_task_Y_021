@@ -1,0 +1,1016 @@
+[
+  {
+    "id": "1778804625497",
+    "name": "API测试模拟",
+    "years": [
+      [
+        {
+          "temperature": 0,
+          "precipitation": 30
+        },
+        {
+          "temperature": 2,
+          "precipitation": 35
+        },
+        {
+          "temperature": 8,
+          "precipitation": 50
+        },
+        {
+          "temperature": 15,
+          "precipitation": 60
+        },
+        {
+          "temperature": 20,
+          "precipitation": 80
+        },
+        {
+          "temperature": 25,
+          "precipitation": 100
+        },
+        {
+          "temperature": 28,
+          "precipitation": 120
+        },
+        {
+          "temperature": 27,
+          "precipitation": 110
+        },
+        {
+          "temperature": 22,
+          "precipitation": 80
+        },
+        {
+          "temperature": 15,
+          "precipitation": 60
+        },
+        {
+          "temperature": 8,
+          "precipitation": 45
+        },
+        {
+          "temperature": 3,
+          "precipitation": 35
+        }
+      ],
+      [
+        {
+          "temperature": 0,
+          "precipitation": 30
+        },
+        {
+          "temperature": 2,
+          "precipitation": 35
+        },
+        {
+          "temperature": 8,
+          "precipitation": 50
+        },
+        {
+          "temperature": 15,
+          "precipitation": 60
+        },
+        {
+          "temperature": 20,
+          "precipitation": 80
+        },
+        {
+          "temperature": 25,
+          "precipitation": 100
+        },
+        {
+          "temperature": 28,
+          "precipitation": 120
+        },
+        {
+          "temperature": 27,
+          "precipitation": 110
+        },
+        {
+          "temperature": 22,
+          "precipitation": 80
+        },
+        {
+          "temperature": 15,
+          "precipitation": 60
+        },
+        {
+          "temperature": 8,
+          "precipitation": 45
+        },
+        {
+          "temperature": 3,
+          "precipitation": 35
+        }
+      ],
+      [
+        {
+          "temperature": 0,
+          "precipitation": 30
+        },
+        {
+          "temperature": 2,
+          "precipitation": 35
+        },
+        {
+          "temperature": 8,
+          "precipitation": 50
+        },
+        {
+          "temperature": 15,
+          "precipitation": 60
+        },
+        {
+          "temperature": 20,
+          "precipitation": 80
+        },
+        {
+          "temperature": 25,
+          "precipitation": 100
+        },
+        {
+          "temperature": 28,
+          "precipitation": 120
+        },
+        {
+          "temperature": 27,
+          "precipitation": 110
+        },
+        {
+          "temperature": 22,
+          "precipitation": 80
+        },
+        {
+          "temperature": 15,
+          "precipitation": 60
+        },
+        {
+          "temperature": 8,
+          "precipitation": 45
+        },
+        {
+          "temperature": 3,
+          "precipitation": 35
+        }
+      ],
+      [
+        {
+          "temperature": 0,
+          "precipitation": 30
+        },
+        {
+          "temperature": 2,
+          "precipitation": 35
+        },
+        {
+          "temperature": 8,
+          "precipitation": 50
+        },
+        {
+          "temperature": 15,
+          "precipitation": 60
+        },
+        {
+          "temperature": 20,
+          "precipitation": 80
+        },
+        {
+          "temperature": 25,
+          "precipitation": 100
+        },
+        {
+          "temperature": 28,
+          "precipitation": 120
+        },
+        {
+          "temperature": 27,
+          "precipitation": 110
+        },
+        {
+          "temperature": 22,
+          "precipitation": 80
+        },
+        {
+          "temperature": 15,
+          "precipitation": 60
+        },
+        {
+          "temperature": 8,
+          "precipitation": 45
+        },
+        {
+          "temperature": 3,
+          "precipitation": 35
+        }
+      ],
+      [
+        {
+          "temperature": 0,
+          "precipitation": 30
+        },
+        {
+          "temperature": 2,
+          "precipitation": 35
+        },
+        {
+          "temperature": 8,
+          "precipitation": 50
+        },
+        {
+          "temperature": 15,
+          "precipitation": 60
+        },
+        {
+          "temperature": 20,
+          "precipitation": 80
+        },
+        {
+          "temperature": 25,
+          "precipitation": 100
+        },
+        {
+          "temperature": 28,
+          "precipitation": 120
+        },
+        {
+          "temperature": 27,
+          "precipitation": 110
+        },
+        {
+          "temperature": 22,
+          "precipitation": 80
+        },
+        {
+          "temperature": 15,
+          "precipitation": 60
+        },
+        {
+          "temperature": 8,
+          "precipitation": 45
+        },
+        {
+          "temperature": 3,
+          "precipitation": 35
+        }
+      ],
+      [
+        {
+          "temperature": 0,
+          "precipitation": 30
+        },
+        {
+          "temperature": 2,
+          "precipitation": 35
+        },
+        {
+          "temperature": 8,
+          "precipitation": 50
+        },
+        {
+          "temperature": 15,
+          "precipitation": 60
+        },
+        {
+          "temperature": 20,
+          "precipitation": 80
+        },
+        {
+          "temperature": 25,
+          "precipitation": 100
+        },
+        {
+          "temperature": 28,
+          "precipitation": 120
+        },
+        {
+          "temperature": 27,
+          "precipitation": 110
+        },
+        {
+          "temperature": 22,
+          "precipitation": 80
+        },
+        {
+          "temperature": 15,
+          "precipitation": 60
+        },
+        {
+          "temperature": 8,
+          "precipitation": 45
+        },
+        {
+          "temperature": 3,
+          "precipitation": 35
+        }
+      ],
+      [
+        {
+          "temperature": 0,
+          "precipitation": 30
+        },
+        {
+          "temperature": 2,
+          "precipitation": 35
+        },
+        {
+          "temperature": 8,
+          "precipitation": 50
+        },
+        {
+          "temperature": 15,
+          "precipitation": 60
+        },
+        {
+          "temperature": 20,
+          "precipitation": 80
+        },
+        {
+          "temperature": 25,
+          "precipitation": 100
+        },
+        {
+          "temperature": 28,
+          "precipitation": 120
+        },
+        {
+          "temperature": 27,
+          "precipitation": 110
+        },
+        {
+          "temperature": 22,
+          "precipitation": 80
+        },
+        {
+          "temperature": 15,
+          "precipitation": 60
+        },
+        {
+          "temperature": 8,
+          "precipitation": 45
+        },
+        {
+          "temperature": 3,
+          "precipitation": 35
+        }
+      ],
+      [
+        {
+          "temperature": 0,
+          "precipitation": 30
+        },
+        {
+          "temperature": 2,
+          "precipitation": 35
+        },
+        {
+          "temperature": 8,
+          "precipitation": 50
+        },
+        {
+          "temperature": 15,
+          "precipitation": 60
+        },
+        {
+          "temperature": 20,
+          "precipitation": 80
+        },
+        {
+          "temperature": 25,
+          "precipitation": 100
+        },
+        {
+          "temperature": 28,
+          "precipitation": 120
+        },
+        {
+          "temperature": 27,
+          "precipitation": 110
+        },
+        {
+          "temperature": 22,
+          "precipitation": 80
+        },
+        {
+          "temperature": 15,
+          "precipitation": 60
+        },
+        {
+          "temperature": 8,
+          "precipitation": 45
+        },
+        {
+          "temperature": 3,
+          "precipitation": 35
+        }
+      ],
+      [
+        {
+          "temperature": 0,
+          "precipitation": 30
+        },
+        {
+          "temperature": 2,
+          "precipitation": 35
+        },
+        {
+          "temperature": 8,
+          "precipitation": 50
+        },
+        {
+          "temperature": 15,
+          "precipitation": 60
+        },
+        {
+          "temperature": 20,
+          "precipitation": 80
+        },
+        {
+          "temperature": 25,
+          "precipitation": 100
+        },
+        {
+          "temperature": 28,
+          "precipitation": 120
+        },
+        {
+          "temperature": 27,
+          "precipitation": 110
+        },
+        {
+          "temperature": 22,
+          "precipitation": 80
+        },
+        {
+          "temperature": 15,
+          "precipitation": 60
+        },
+        {
+          "temperature": 8,
+          "precipitation": 45
+        },
+        {
+          "temperature": 3,
+          "precipitation": 35
+        }
+      ],
+      [
+        {
+          "temperature": 0,
+          "precipitation": 30
+        },
+        {
+          "temperature": 2,
+          "precipitation": 35
+        },
+        {
+          "temperature": 8,
+          "precipitation": 50
+        },
+        {
+          "temperature": 15,
+          "precipitation": 60
+        },
+        {
+          "temperature": 20,
+          "precipitation": 80
+        },
+        {
+          "temperature": 25,
+          "precipitation": 100
+        },
+        {
+          "temperature": 28,
+          "precipitation": 120
+        },
+        {
+          "temperature": 27,
+          "precipitation": 110
+        },
+        {
+          "temperature": 22,
+          "precipitation": 80
+        },
+        {
+          "temperature": 15,
+          "precipitation": 60
+        },
+        {
+          "temperature": 8,
+          "precipitation": 45
+        },
+        {
+          "temperature": 3,
+          "precipitation": 35
+        }
+      ]
+    ],
+    "timestamp": "2026-05-15T00:23:45.497Z"
+  },
+  {
+    "id": "1778804640548",
+    "name": "API测试模拟",
+    "years": [
+      [
+        {
+          "temperature": 0,
+          "precipitation": 30
+        },
+        {
+          "temperature": 2,
+          "precipitation": 35
+        },
+        {
+          "temperature": 8,
+          "precipitation": 50
+        },
+        {
+          "temperature": 15,
+          "precipitation": 60
+        },
+        {
+          "temperature": 20,
+          "precipitation": 80
+        },
+        {
+          "temperature": 25,
+          "precipitation": 100
+        },
+        {
+          "temperature": 28,
+          "precipitation": 120
+        },
+        {
+          "temperature": 27,
+          "precipitation": 110
+        },
+        {
+          "temperature": 22,
+          "precipitation": 80
+        },
+        {
+          "temperature": 15,
+          "precipitation": 60
+        },
+        {
+          "temperature": 8,
+          "precipitation": 45
+        },
+        {
+          "temperature": 3,
+          "precipitation": 35
+        }
+      ],
+      [
+        {
+          "temperature": 0,
+          "precipitation": 30
+        },
+        {
+          "temperature": 2,
+          "precipitation": 35
+        },
+        {
+          "temperature": 8,
+          "precipitation": 50
+        },
+        {
+          "temperature": 15,
+          "precipitation": 60
+        },
+        {
+          "temperature": 20,
+          "precipitation": 80
+        },
+        {
+          "temperature": 25,
+          "precipitation": 100
+        },
+        {
+          "temperature": 28,
+          "precipitation": 120
+        },
+        {
+          "temperature": 27,
+          "precipitation": 110
+        },
+        {
+          "temperature": 22,
+          "precipitation": 80
+        },
+        {
+          "temperature": 15,
+          "precipitation": 60
+        },
+        {
+          "temperature": 8,
+          "precipitation": 45
+        },
+        {
+          "temperature": 3,
+          "precipitation": 35
+        }
+      ],
+      [
+        {
+          "temperature": 0,
+          "precipitation": 30
+        },
+        {
+          "temperature": 2,
+          "precipitation": 35
+        },
+        {
+          "temperature": 8,
+          "precipitation": 50
+        },
+        {
+          "temperature": 15,
+          "precipitation": 60
+        },
+        {
+          "temperature": 20,
+          "precipitation": 80
+        },
+        {
+          "temperature": 25,
+          "precipitation": 100
+        },
+        {
+          "temperature": 28,
+          "precipitation": 120
+        },
+        {
+          "temperature": 27,
+          "precipitation": 110
+        },
+        {
+          "temperature": 22,
+          "precipitation": 80
+        },
+        {
+          "temperature": 15,
+          "precipitation": 60
+        },
+        {
+          "temperature": 8,
+          "precipitation": 45
+        },
+        {
+          "temperature": 3,
+          "precipitation": 35
+        }
+      ],
+      [
+        {
+          "temperature": 0,
+          "precipitation": 30
+        },
+        {
+          "temperature": 2,
+          "precipitation": 35
+        },
+        {
+          "temperature": 8,
+          "precipitation": 50
+        },
+        {
+          "temperature": 15,
+          "precipitation": 60
+        },
+        {
+          "temperature": 20,
+          "precipitation": 80
+        },
+        {
+          "temperature": 25,
+          "precipitation": 100
+        },
+        {
+          "temperature": 28,
+          "precipitation": 120
+        },
+        {
+          "temperature": 27,
+          "precipitation": 110
+        },
+        {
+          "temperature": 22,
+          "precipitation": 80
+        },
+        {
+          "temperature": 15,
+          "precipitation": 60
+        },
+        {
+          "temperature": 8,
+          "precipitation": 45
+        },
+        {
+          "temperature": 3,
+          "precipitation": 35
+        }
+      ],
+      [
+        {
+          "temperature": 0,
+          "precipitation": 30
+        },
+        {
+          "temperature": 2,
+          "precipitation": 35
+        },
+        {
+          "temperature": 8,
+          "precipitation": 50
+        },
+        {
+          "temperature": 15,
+          "precipitation": 60
+        },
+        {
+          "temperature": 20,
+          "precipitation": 80
+        },
+        {
+          "temperature": 25,
+          "precipitation": 100
+        },
+        {
+          "temperature": 28,
+          "precipitation": 120
+        },
+        {
+          "temperature": 27,
+          "precipitation": 110
+        },
+        {
+          "temperature": 22,
+          "precipitation": 80
+        },
+        {
+          "temperature": 15,
+          "precipitation": 60
+        },
+        {
+          "temperature": 8,
+          "precipitation": 45
+        },
+        {
+          "temperature": 3,
+          "precipitation": 35
+        }
+      ],
+      [
+        {
+          "temperature": 0,
+          "precipitation": 30
+        },
+        {
+          "temperature": 2,
+          "precipitation": 35
+        },
+        {
+          "temperature": 8,
+          "precipitation": 50
+        },
+        {
+          "temperature": 15,
+          "precipitation": 60
+        },
+        {
+          "temperature": 20,
+          "precipitation": 80
+        },
+        {
+          "temperature": 25,
+          "precipitation": 100
+        },
+        {
+          "temperature": 28,
+          "precipitation": 120
+        },
+        {
+          "temperature": 27,
+          "precipitation": 110
+        },
+        {
+          "temperature": 22,
+          "precipitation": 80
+        },
+        {
+          "temperature": 15,
+          "precipitation": 60
+        },
+        {
+          "temperature": 8,
+          "precipitation": 45
+        },
+        {
+          "temperature": 3,
+          "precipitation": 35
+        }
+      ],
+      [
+        {
+          "temperature": 0,
+          "precipitation": 30
+        },
+        {
+          "temperature": 2,
+          "precipitation": 35
+        },
+        {
+          "temperature": 8,
+          "precipitation": 50
+        },
+        {
+          "temperature": 15,
+          "precipitation": 60
+        },
+        {
+          "temperature": 20,
+          "precipitation": 80
+        },
+        {
+          "temperature": 25,
+          "precipitation": 100
+        },
+        {
+          "temperature": 28,
+          "precipitation": 120
+        },
+        {
+          "temperature": 27,
+          "precipitation": 110
+        },
+        {
+          "temperature": 22,
+          "precipitation": 80
+        },
+        {
+          "temperature": 15,
+          "precipitation": 60
+        },
+        {
+          "temperature": 8,
+          "precipitation": 45
+        },
+        {
+          "temperature": 3,
+          "precipitation": 35
+        }
+      ],
+      [
+        {
+          "temperature": 0,
+          "precipitation": 30
+        },
+        {
+          "temperature": 2,
+          "precipitation": 35
+        },
+        {
+          "temperature": 8,
+          "precipitation": 50
+        },
+        {
+          "temperature": 15,
+          "precipitation": 60
+        },
+        {
+          "temperature": 20,
+          "precipitation": 80
+        },
+        {
+          "temperature": 25,
+          "precipitation": 100
+        },
+        {
+          "temperature": 28,
+          "precipitation": 120
+        },
+        {
+          "temperature": 27,
+          "precipitation": 110
+        },
+        {
+          "temperature": 22,
+          "precipitation": 80
+        },
+        {
+          "temperature": 15,
+          "precipitation": 60
+        },
+        {
+          "temperature": 8,
+          "precipitation": 45
+        },
+        {
+          "temperature": 3,
+          "precipitation": 35
+        }
+      ],
+      [
+        {
+          "temperature": 0,
+          "precipitation": 30
+        },
+        {
+          "temperature": 2,
+          "precipitation": 35
+        },
+        {
+          "temperature": 8,
+          "precipitation": 50
+        },
+        {
+          "temperature": 15,
+          "precipitation": 60
+        },
+        {
+          "temperature": 20,
+          "precipitation": 80
+        },
+        {
+          "temperature": 25,
+          "precipitation": 100
+        },
+        {
+          "temperature": 28,
+          "precipitation": 120
+        },
+        {
+          "temperature": 27,
+          "precipitation": 110
+        },
+        {
+          "temperature": 22,
+          "precipitation": 80
+        },
+        {
+          "temperature": 15,
+          "precipitation": 60
+        },
+        {
+          "temperature": 8,
+          "precipitation": 45
+        },
+        {
+          "temperature": 3,
+          "precipitation": 35
+        }
+      ],
+      [
+        {
+          "temperature": 0,
+          "precipitation": 30
+        },
+        {
+          "temperature": 2,
+          "precipitation": 35
+        },
+        {
+          "temperature": 8,
+          "precipitation": 50
+        },
+        {
+          "temperature": 15,
+          "precipitation": 60
+        },
+        {
+          "temperature": 20,
+          "precipitation": 80
+        },
+        {
+          "temperature": 25,
+          "precipitation": 100
+        },
+        {
+          "temperature": 28,
+          "precipitation": 120
+        },
+        {
+          "temperature": 27,
+          "precipitation": 110
+        },
+        {
+          "temperature": 22,
+          "precipitation": 80
+        },
+        {
+          "temperature": 15,
+          "precipitation": 60
+        },
+        {
+          "temperature": 8,
+          "precipitation": 45
+        },
+        {
+          "temperature": 3,
+          "precipitation": 35
+        }
+      ]
+    ],
+    "timestamp": "2026-05-15T00:24:00.548Z"
+  }
+]
